@@ -1,105 +1,110 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:D946EF&height=180&section=header&text=Leonardo%20Muniz&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=%7C%20Full-Stack%20Developer%20%7C&descAlignY=62&descSize=18&descAlign=50" alt="Leonardo Muniz banner" width="100%" />
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://www.instagram.com/munizleonardo/"><img src="https://go-skill-icons.vercel.app/api/icons?i=instagram&theme=dark" alt="Instagram" height="26" /></a>&nbsp;&nbsp;
-  <a href="https://x.com/muniizzleo"><img src="https://go-skill-icons.vercel.app/api/icons?i=x&theme=dark" alt="X" height="26" /></a>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/leonardo-muniz-ab17b718a/"><img src="https://go-skill-icons.vercel.app/api/icons?i=linkedin&theme=dark" alt="LinkedIn" height="26" /></a>
-</p>
+# Leonardo Muniz
+
+**Desenvolvedor Full Stack · Inteligência Artificial · Back-end · Automação**
+
+[munizleo.dev.br](https://munizleo.dev.br) &nbsp;·&nbsp;
+[LinkedIn](https://www.linkedin.com/in/leonardo-muniz-ab17b718a/) &nbsp;·&nbsp;
+[E-mail](mailto:munizzleonardo@gmail.com)
 
 <br>
 
-<details open>
-<summary><strong>🇧🇷 Sobre mim</strong></summary>
+Construo **agentes de IA em produção** com LLMs que usam ferramentas reais (APIs e banco de dados),<br>
+com engenharia de prompt, guardrails contra prompt injection e escalonamento para humano.<br>
+Base sólida em **back-end orientado a eventos**, **automação com n8n** e aplicações **Next.js + Supabase**.<br>
+Uso IA em todo o ciclo de desenvolvimento, sempre com code review e testes.
+
+<details>
+<summary><b>English</b></summary>
 <br>
 
-Me chamo Leonardo Muniz, tenho 29 anos e sou natural do Rio de Janeiro. Formado em Administração e atualmente estou cursando Engenharia de Software.
+I build **production AI agents** with LLMs that use real tools (APIs and databases), with prompt engineering, prompt-injection guardrails and human handoff. Strong background in **event-driven back-end**, **n8n automation** and **Next.js + Supabase** applications. I use AI across the whole development cycle, always backed by code review and tests.
 
 </details>
 
 <details>
-<summary><strong>🇺🇸 About me</strong></summary>
+<summary><b>Español</b></summary>
 <br>
 
-My name is Leonardo Muniz, I'm 29 years old and I'm from Rio de Janeiro. I have a degree in Business Administration and am currently studying Software Engineering.
-
-</details>
-
-<details>
-<summary><strong>🇪🇸 Sobre mí</strong></summary>
-<br>
-
-Me llamo Leonardo Muniz, tengo 29 años y soy de Río de Janeiro. Soy licenciado en Administración de Empresas y actualmente estudio Ingeniería de Software.
+Construyo **agentes de IA en producción** con LLMs que usan herramientas reales (APIs y bases de datos), con ingeniería de prompts, protección contra prompt injection y escalamiento a humanos. Base sólida en **back-end orientado a eventos**, **automatización con n8n** y aplicaciones **Next.js + Supabase**. Uso IA en todo el ciclo de desarrollo, siempre con code review y pruebas.
 
 </details>
 
 <br>
 
-## 🛠️ Stack
+## Inteligência Artificial
+
+![OpenAI API](https://img.shields.io/badge/OpenAI%20API-111111?style=for-the-badge)
+![LLM Agents](https://img.shields.io/badge/Agentes%20com%20LLMs-111111?style=for-the-badge)
+![n8n AI Agents](https://img.shields.io/badge/n8n%20AI%20Agents-111111?style=for-the-badge&logo=n8n&logoColor=white)
+![Tool Calling](https://img.shields.io/badge/Tool%20Calling-111111?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Engenharia%20de%20Prompt-111111?style=for-the-badge)
+![Guardrails](https://img.shields.io/badge/Guardrails-111111?style=for-the-badge)
+![Human-in-the-loop](https://img.shields.io/badge/Human--in--the--loop-111111?style=for-the-badge)
+
+**Desenvolvimento assistido por IA**
+
+![Claude Code](https://img.shields.io/badge/Claude%20Code-111111?style=for-the-badge&logo=claude&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-111111?style=for-the-badge&logo=cursor&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-111111?style=for-the-badge)
+
+<br>
+
+## Stack
 
 **Linguagens**
-<br>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=js,ts&theme=dark" alt="JavaScript, TypeScript" />
+
+![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL%20%C2%B7%20PL%2FpgSQL-111111?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Back-end**
+
+![Node.js](https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-111111?style=for-the-badge&logo=express&logoColor=white)
+![APIs REST](https://img.shields.io/badge/APIs%20REST-111111?style=for-the-badge)
+![Webhooks](https://img.shields.io/badge/Webhooks-111111?style=for-the-badge)
+![Event-driven](https://img.shields.io/badge/Event--Driven-111111?style=for-the-badge)
 
 **Front-end**
-<br>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=html,react,nextjs,tailwindcss,shadcn&theme=dark" alt="HTML5, React, Next.js, Tailwind CSS, shadcn/ui" />
 
-**Back-end & APIs**
-<br>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs,n8n,api&theme=dark" alt="Node.js, n8n, REST API" />
-<br>
-<img src="https://img.shields.io/badge/API%20REST-8B5CF6?style=flat-square&logoColor=white" alt="API REST" />
-<img src="https://img.shields.io/badge/Webhooks-A855F7?style=flat-square&logoColor=white" alt="Webhooks" />
-<img src="https://img.shields.io/badge/Server%20Actions-C026D3?style=flat-square&logoColor=white" alt="Server Actions" />
-<img src="https://img.shields.io/badge/Integra%C3%A7%C3%B5es%20Externas-D946EF?style=flat-square&logoColor=white" alt="Integrações Externas" />
+![React](https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-111111?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-111111?style=for-the-badge&logo=shadcnui&logoColor=white)
 
 **Banco de Dados**
-<br>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=mysql,postgres,supabase&theme=dark" alt="MySQL, PostgreSQL, Supabase" />
 
-**Containerização & CI/CD**
-<br>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=docker,githubactions&theme=dark" alt="Docker, CI/CD" />
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-111111?style=for-the-badge&logo=supabase&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-111111?style=for-the-badge&logo=mysql&logoColor=white)
 
-**CMS**
-<br>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=wordpress&theme=dark" alt="WordPress" />
+**Automação**
 
-**Ferramentas & Deploy**
-<br>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=git,github,vercel,figma,cursor&theme=dark" alt="Git, GitHub, Vercel, Figma, Cursor" />
+![n8n](https://img.shields.io/badge/n8n-111111?style=for-the-badge&logo=n8n&logoColor=white)
+![Chatwoot](https://img.shields.io/badge/Chatwoot%20API-111111?style=for-the-badge)
+![ClickUp](https://img.shields.io/badge/ClickUp%20API-111111?style=for-the-badge&logo=clickup&logoColor=white)
 
-**Sistemas Operacionais**
-<br>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=windows,linux,apple&theme=dark" alt="Windows, Linux, iOS" />
+**Testes, Deploy e DevOps**
 
-## 🤖 Inteligência Artificial
+![Jest](https://img.shields.io/badge/Jest-111111?style=for-the-badge&logo=jest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-111111?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-111111?style=for-the-badge&logo=vercel&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-111111?style=for-the-badge&logo=githubactions&logoColor=white)
 
-<img src="https://go-skill-icons.vercel.app/api/icons?i=claude,chatgpt,cursor&theme=dark" alt="Claude, ChatGPT/Codex, Cursor" />
-<br>
+**Segurança**
 
-## 🌎 Idiomas
-
-<p align="center">
-  <img src="https://hatscripts.github.io/circle-flags/flags/br.svg" width="36" height="36" alt="Português" />&nbsp;<strong>Português</strong> — Nativo &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://hatscripts.github.io/circle-flags/flags/us.svg" width="36" height="36" alt="Inglês" />&nbsp;<strong>Inglês</strong> — Avançado &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://hatscripts.github.io/circle-flags/flags/es.svg" width="36" height="36" alt="Espanhol" />&nbsp;<strong>Espanhol</strong> — Intermediário
-</p>
+![RLS](https://img.shields.io/badge/Row%20Level%20Security-111111?style=for-the-badge)
+![RBAC](https://img.shields.io/badge/Acesso%20por%20Perfil-111111?style=for-the-badge)
+![LGPD GDPR](https://img.shields.io/badge/GDPR%20%C2%B7%20TCPA-111111?style=for-the-badge)
 
 <br>
 
-## 📈 Atividade
+<sub>Engenharia de Software (em andamento) · Administração (concluída)</sub><br>
+<sub>Português nativo · Inglês avançado · Espanhol intermediário</sub>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Munizleonardo/Munizleonardo/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Munizleonardo/Munizleonardo/output/github-contribution-grid-snake.svg">
-    <img alt="Cobra animada comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/Munizleonardo/Munizleonardo/output/github-contribution-grid-snake.svg" width="100%">
-  </picture>
-</p>
-
-<p align="center">
-  <sub>Feito com 💙 por Leonardo Muniz</sub>
-</p>
+</div>
